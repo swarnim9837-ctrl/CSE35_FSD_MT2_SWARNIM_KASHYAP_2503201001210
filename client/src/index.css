@@ -1,0 +1,36 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; background: #f8f9fa; }
+.header { background: rgb(215,215,215); padding: 20px; }
+.header-content { max-width: 1200px; margin: auto; padding: 20px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+.logo { font-size: 40px; font-weight: bold; color: #2c3e50; }
+.logo span { color: #3498db; }
+.nav { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
+.nav a { text-decoration: none; color: #555; }
+main { max-width: 1200px; margin: auto; padding: 30px 20px; min-height: 60vh; }
+section { margin-bottom: 30px; }
+h2 { margin-bottom: 20px; color: #2c3e50; }
+p { margin-bottom: 6px; }
+.search { width: 100%; padding: 12px; margin-bottom: 24px; border: 1px solid #ddd; border-radius: 8px; }
+.products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+.card { display: flex; flex-direction: column; background: white; border: 1px solid #ddd; padding: 12px; border-radius: 8px; text-align: center; }
+.card img { width: 100%; height: 200px; object-fit: contain; background: #f0f0f0; padding: 10px; }
+.card h4 { font-size: 14px; margin: 8px 0 4px; }
+.card p { font-size: 13px; color: #666; }
+.price { color: #3498db; font-weight: bold; margin: 6px 0; }
+button { background: #3498db; color: white; border: none; padding: 7px 12px; border-radius: 5px; cursor: pointer; }
+button:hover { background: #2980b9; }
+button:disabled { opacity: .4; cursor: default; }
+button.plain { background: none; color: #2980b9; }
+button.link { display: block; flex: 1; background: none; color: inherit; padding: 0; }
+img { max-width: 100%; }
+.details, .cart { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.cart { grid-template-columns: 1fr 260px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid #ddd; }
+.row img { width: 70px; }
+.grow { flex: 1; min-width: 140px; }
+aside { padding: 16px; background: white; border-radius: 8px; }
+.error { color: #a32020; }
+footer { background: #2c3e50; color: white; text-align: center; padding: 30px 20px; margin-top: 40px; }
+footer a { color: #bdc3c7; margin: 0 10px; text-decoration: none; }
+footer p { margin-top: 15px; color: #bdc3c7; }
+@media (max-width: 700px) { .details, .cart { grid-template-columns: 1fr; } }

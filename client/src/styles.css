@@ -1,0 +1,30 @@
+:root { --ink: #172a3a; --bg: #f3f6f8; --card: #fff; --accent: #0b6e69; --line: #d5dee4; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--ink); }
+header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; padding: 1rem; background: var(--ink); color: #fff; }
+h1 { margin: 0; font-size: 1.4rem; }
+h2 { margin: 0; font-size: 1rem; }
+input { flex: 1; min-width: 12rem; padding: .6rem; border: 0; border-radius: 6px; font: inherit; }
+button { padding: .5rem .8rem; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
+button:disabled { opacity: .4; cursor: default; }
+button.link { background: none; color: var(--accent); padding: .5rem 0; text-decoration: underline; }
+.error { margin: 1rem; color: #a4161a; }
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 1rem; padding: 1rem; align-items: start; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.card, .cart { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; }
+.card { display: flex; flex-direction: column; gap: .5rem; }
+.card img { width: 100%; height: 160px; object-fit: contain; }
+.actions, .row { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.actions { margin-top: auto; }
+.cart { position: sticky; top: 5rem; max-height: calc(100vh - 6rem); overflow-y: auto; }
+.item { padding: .8rem 0; border-bottom: 1px solid var(--line); }
+.item b { display: inline-block; min-width: 2rem; text-align: center; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: .4rem; }
+dd { margin: 0; text-align: right; }
+.toggle, .close { display: none; }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: 1fr; }
+  .toggle, .close { display: inline-block; }
+  .cart { display: none; }
+  .cart.open { display: block; position: fixed; inset: 0; z-index: 3; max-height: none; border-radius: 0; }
+}
